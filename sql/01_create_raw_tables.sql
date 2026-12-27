@@ -1,0 +1,53 @@
+DROP TABLE IF EXISTS raw_sub;
+CREATE TABLE raw_sub (
+    adsh TEXT,
+    cik TEXT,
+    name TEXT,
+    sic TEXT,
+    countryba TEXT,
+    stprba TEXT,
+    cityba TEXT,
+    zipba TEXT,
+    bas1 TEXT,
+    bas2 TEXT,
+    baph TEXT,
+    countryma TEXT,
+    stprma TEXT,
+    cityma TEXT,
+    zipma TEXT,
+    mas1 TEXT,
+    mas2 TEXT,
+    countryinc TEXT,
+    stprinc TEXT,
+    ein TEXT,
+    former TEXT,
+    changed TEXT,
+    afs TEXT,
+    wksi TEXT,
+    fye TEXT,
+    form TEXT,
+    period TEXT,
+    fy INTEGER,
+    fp TEXT,
+    filed TEXT,
+    accepted TEXT,
+    prevrpt TEXT,
+    detail TEXT,
+    instance TEXT,
+    nciks INTEGER,
+    aciks TEXT
+);
+
+DROP TABLE IF EXISTS raw_num;
+CREATE TABLE raw_num (
+    adsh TEXT,
+    tag TEXT,
+    version TEXT,
+    ddate TEXT,
+    qtrs INTEGER,
+    uom TEXT,
+    segments TEXT,
+    coreg TEXT,
+    value NUMERIC,
+    footnote TEXT
+);
