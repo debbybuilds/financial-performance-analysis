@@ -8,3 +8,6 @@
 venv/
 __pycache__/
 .ipynb_checkpoints/
+
+# Raw datasets (too large for GitHub)
+data/raw/
