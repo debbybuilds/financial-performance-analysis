@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Excel temporary files
+~$*.xlsx
+
+# Python
+venv/
+__pycache__/
+.ipynb_checkpoints/
