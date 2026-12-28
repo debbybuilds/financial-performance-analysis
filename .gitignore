@@ -11,3 +11,6 @@ __pycache__/
 
 # Raw datasets (too large for GitHub)
 data/raw/
+
+# Python virtual environment
+.venv/
